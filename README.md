@@ -105,6 +105,10 @@ They're rule-based: no language model is needed.
    python -m pip install "xania-explorer @ git+https://github.com/abraidotti/xania-explorer"
    python -m pip install -e ".[dev,sim]"
    ```
+3. Point Xania Explorer at a Xania checkout, which it reads for the game's tables:
+   ```sh
+   export XANIA_DIR=/path/to/xania     # $env:XANIA_DIR = "C:\path\to\xania" in PowerShell
+   ```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
